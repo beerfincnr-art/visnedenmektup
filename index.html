@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>vişneden mektup</title>
+    <link rel="stylesheet" href="may.css">
+</head>
+<body>
+
+    <div class="container">
+        <div class="heart" id="heart" onclick="openLetter()"></div>
+
+        <div class="letter-container" id="letterContainer">
+            <div class="letter">
+                <h2>Sevgilim,</h2>
+                <p> Seninle gülmek seninle büyümek ve tüm anlarımı
+				seninle paylaşmak hayatımdaki en güzel şey. Aradan ne kadar yıl geçerse geçsin 
+				aynı sevgi aynı bağlılık ve seninle geçsin. Birlikte yaşayacağımız onlarca anımızın 
+				gezeceğimiz bir sürü yerlerimizin ve hiç bitmeyen sarılmalarımızın olmasını dilerim.
+				  </p>
+                <p>Seni çok seviyorum iyi ki varsın hayatım 🖤 </p>
+                <button onclick="closeLetter()">Kapat</button>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        function openLetter() {
+            document.getElementById('letterContainer').classList.add('active');
+            document.getElementById('heart').style.opacity = '0';
+        }
+
+        function closeLetter() {
+            document.getElementById('letterContainer').classList.remove('active');
+            document.getElementById('heart').style.opacity = '1';
+        }
+    </script>
+</body>
+</html>
